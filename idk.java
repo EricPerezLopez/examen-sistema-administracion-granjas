@@ -107,6 +107,7 @@ public class idk {
               case 3:
                 System.out.println("tornant al menu principal");
                 ap = false;
+                break;
               default:
                 System.out.println("introduce un valor valido");
                 break;
