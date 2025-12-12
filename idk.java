@@ -108,11 +108,12 @@ public class idk {
                 System.out.println("tornant al menu principal");
                 ap = false;
                 break;
+                
               default:
                 System.out.println("introduce un valor valido");
                 break;
             }
-            }
+            }break;
         case 4:
         for (int i = 0; i < asf.length; i++ ){
              System.err.println(asf[i]);
